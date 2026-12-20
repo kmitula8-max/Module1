@@ -38,4 +38,4 @@ print("d:", d)
 
 
 ## Result
-Program executed successfully.
+Thus, the Python program to evaluate Boolean and arithmetic expressions was executed successfully, and the output was verified.
