@@ -19,8 +19,7 @@ else:
     print("ODD")
 ```
 ## Output
-<img width="1377" height="682" alt="Screenshot 2026-12-20 191043" src="https://github.com/user-attachments/assets/0e28dbb1-aceb-4d5a-930a-706dd00208cb" />
-
+<img width="382" height="155" alt="Screenshot 2026-12-20 191657" src="https://github.com/user-attachments/assets/59e6ccd4-c832-4aae-8074-1e76e9d1e78b" />
 
 ## Result
 Program executed successfully.
